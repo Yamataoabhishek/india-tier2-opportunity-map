@@ -21,18 +21,18 @@ sum of population_2011 = 375457282
 sum of per_capita_income_inr = 20888529
 ```
 
-## Part A: cleaning rules and why
-
-1. **Duplicates:** exact duplicate demographic rows are dropped (first kept) because a district counted twice would double its weight in every average; a duplicate adds no information, unlike a blank, which is a missing value in a real record.
-2. **Defect counts:** defects are counted after deduplication and before any replacement, so the counts describe the data that will actually be repaired.
-3. **State names:** spellings are standardised with a strip, lower-case and a synonym map, because "U.P." and "uttar pradesh " are the same state and would otherwise split one state into several groups.
-4. **Impossible literacy:** values above 100 are replaced with the median of the valid values, which resists outliers. That median was computed on the de-duplicated table before anything was replaced.
-5. **Blank digital indicators:** blanks are filled with the mean of the observed values rather than dropped, which keeps the district in the pool. The means were computed on the whole digital-economy table as read, before the join and before filling.
-6. **Join:** an inner join keeps only districts present in both tables, since a score needs both demographic and digital indicators. Unmatched economy rows are counted as `economy_only_rows`.
-7. **Zero population:** districts with a 2021 population of 0 are dropped because a growth rate cannot be computed from a value that really means "not recorded".
-8. **Growth:** `growth_pct = (population_2021 - population_2011) / population_2011 * 100`, the standard percentage change over the census interval.
-9. **Tier-2 pool:** the brief concerns Tier-2 launches, so all later analysis uses `city_tier == "Tier-2"`.
+##**Part A: Cleaning rules and why**
+1. **Duplicates**: I removed exact duplicate demographic rows and kept the first copy. If the same district appeared twice, it could affect the averages more than it should. A duplicate does not add new information, while a blank may represent missing information in a real record.
+2. **Defect counts**: I counted the data issues after removing duplicates but before fixing anything. This way, the counts show what needed to be corrected in the data.
+3. **State names**: I cleaned up state names by removing extra spaces, using lowercase, and matching common shortened names to the full name. For example, “U.P.” and “uttar pradesh ” refer to the same state, so standardising them keeps them together.
+4. **Impossible literacy values**: I replaced literacy values above 100 with the median of the valid values. The median is less affected by unusually high or low values. I calculated it after removing duplicates and before replacing any values.
+5. **Blank digital indicators**: I filled blank digital indicator values with the mean of the available values instead of removing those districts. I calculated each mean from the original digital economy table, before joining the tables or filling blanks.
+6. **Joining the tables**: I used an inner join to keep districts that appear in both tables, since the score needs both demographic and digital information. I counted economy rows without a matching demographic record as economy_only_rows.
+7. **Zero population**: I removed districts with a 2021 population of zero because a population growth rate cannot be calculated reliably using a zero starting value. In this dataset, zero may mean the population was not recorded.
+8. **Growth**: I calculated population growth using the standard percentage-change formula:
+   growth_pct = (population_2021 - population_2011) / population_2011 * 100
+9. **Tier-2 pool**: Since the brief is about Tier-2 launches, I used only records where city_tier == "Tier-2" for the later analysis.
 
 ## AI help
 
-An AI assistant (Claude) drafted the scripts in `code/` and the first versions of the documents in `docs/`. I ran every script myself in Google Colab, checked the outputs against the brief's arithmetic, and can explain the scripts.
+An AI assistant (Claude) drafted the scripts in `code/` and the first versions of the documents in `docs/`. I ran every script myself in Google Colab,then checked the outputs against the brief's arithmetic, and I can explain the scripts.
