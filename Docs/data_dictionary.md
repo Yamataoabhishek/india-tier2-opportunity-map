@@ -1,6 +1,6 @@
 # Data dictionary
 
-There are two raw files: `demographics_raw.csv` (8 columns) and `digital_economy_raw.csv` (4 columns). Here's what each column means and what could go wrong with it. The counts come from `outputs/part_a_results.txt`.
+There are two raw files: `demographics_raw.csv` (8 columns) and `digital_economy_raw.csv` (4 columns). below is what each column means and what could go wrong with it. The counts come from `outputs/part_a_results.txt`.
 
 | Table | Column | What it means | Unit or allowed values | Owning team | What could go wrong |
 |---|---|---|---|---|---|
