@@ -1,5 +1,9 @@
+# Baseline run (no specification, no grounding pack)
+
+## My message
 Which ten Tier-2 districts should the brand shortlist for launch, and which of them are safe under any reasonable weighting?
-Answer from claude:
+
+## Assistant reply:
 I can't answer this yet because there's nothing to work from. This is the first message in our conversation, and there are no uploaded files. I have no district list, no scoring criteria, and no data on which districts count as Tier-2 for your brand. I also have no earlier message or reply to paste word for word, so I'd be making that up. Any ten districts I named would be invented.
 
 To shortlist ten and test which hold up under any reasonable weighting, I need:
