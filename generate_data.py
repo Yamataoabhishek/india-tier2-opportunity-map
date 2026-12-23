@@ -70,6 +70,6 @@ with open("data/demographics_raw.csv", "w", newline="") as f:
     w.writerows(demo)
 with open("data/digital_economy_raw.csv", "w", newline="") as f:
     w = csv.writer(f)
-    w.writerow(["district_id", "per_capita_income_inr", "internet_users_pct", "smartphone_users_pct"])
+    w.writerow(["district_id", "per_capita_income_INR", "internet_users_pct", "smartphone_users_pct"])
     w.writerows(econ)
 print("data/demographics_raw.csv:", len(demo), "rows; data/digital_economy_raw.csv:", len(econ), "rows")
