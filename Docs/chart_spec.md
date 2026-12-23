@@ -31,12 +31,12 @@ I'm not drawing these, only describing them. Together they cover the decision: w
 - **Baseline:** No zero-based bar here, but the colour scale is fixed from -1 to 1 with 0 in the middle, so a weak correlation never looks strong (keeps the lie factor near 1).
 - **Colour:** Saturation shows the size of the correlation (stronger colour, stronger relationship). I'd use a colour-blind-friendly diverging scale (blue for negative, orange for positive) with a visible label on any cell above 0.70.
 
-| indicator | growth_pct | literacy_pct | internet_users_pct | per_capita_income_inr |
+| indicator | growth_pct | literacy_pct | internet_users_pct | per_capita_income_INR |
 |---|---|---|---|---|
 | growth_pct | 1.0000 | 0.1664 | -0.0237 | 0.0356 |
 | literacy_pct | 0.1664 | 1.0000 | 0.4018 | 0.3111 |
 | internet_users_pct | -0.0237 | 0.4018 | 1.0000 | 0.8077 |
-| per_capita_income_inr | 0.0356 | 0.3111 | 0.8077 | 1.0000 |
+| per_capita_income_INR | 0.0356 | 0.3111 | 0.8077 | 1.0000 |
 
 ## Chart 3: State view of the Tier-2 pool
 
