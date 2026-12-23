@@ -27,7 +27,7 @@ While we push the North Star up, these need to stay healthy:
 
 | Guardrail | Value right now | How chasing the North Star could hurt it | Owner |
 |---|---|---|---|
-| Average income, `tier2_mean_income_inr` | INR 85338.1682 | Income isn't in the score (it's 0.8077 correlated with internet use), so we could end up picking districts where people simply can't afford the product. | Costing and finance analyst |
+| Average income, `tier2_mean_income_INR` | INR 85338.1682 | Income isn't in the score (it's 0.8077 correlated with internet use), so we could end up picking districts where people simply can't afford the product. | Costing and finance analyst |
 | Share of internet values we had to fill in: `blank_internet / economy_rows` | 14 / 246 = 0.0569 (about 5.7%) | Filled-in values are just the average, so a district's internet score might come from a guess instead of a real measurement. | owner of Data quality |
 | Districts lost in the join: `economy_only_rows` | 10 | If we keep cutting unmatched districts to get cleaner data, we may throw away places that would have scored well. | Data engineering lead |
 | Districts lost to the zero-population rule: `inner_merge_rows − rows_after_dropping_zero_population` | 236 − 234 = 2 | Dropping districts with a 2021 population of 0 removes them from the race, even though they might be good markets. | Owner of Data quality |
