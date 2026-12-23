@@ -6,7 +6,7 @@ Tamil Nadu is top for both growth (15.7766%) and literacy (81.8444%). Kerala is 
 
 ## (b) Which indicators overlap, and what I did about it
 
-Only one pair crosses the 0.70 warning line: `internet_users_pct & per_capita_income_inr`, at 0.8077 (`pairs_above_0_70_count` = 1). If I square it, 0.8077 × 0.8077 = 0.6524, so roughly 65% of the movement in one is shared with the other.
+Only one pair crosses the 0.70 warning line: `internet_users_pct & per_capita_income_INR`, at 0.8077 (`pairs_above_0_70_count` = 1). If I square it, 0.8077 × 0.8077 = 0.6524, so roughly 65% of the movement in one is shared with the other.
 
 So I gave income **no weight**. I kept internet use because leadership named it as a criterion, and I'm tracking income as a guardrail instead. If I weighted both, I'd be counting digital maturity and purchasing power twice, and the score would lean toward districts that are strong on that one thing.
 
