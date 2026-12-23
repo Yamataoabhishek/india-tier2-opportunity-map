@@ -5,7 +5,7 @@ import pandas as pd
 from helpers import fmt
 from part_a import build_clean_data
 
-INDICATORS = ["growth_pct", "literacy_pct", "internet_users_pct", "per_capita_income_inr"]
+INDICATORS = ["growth_pct", "literacy_pct", "internet_users_pct", "per_capita_income_INR"]
 
 if __name__ == "__main__":
     _, tier2, _ = build_clean_data()
@@ -45,8 +45,8 @@ if __name__ == "__main__":
         ("corr_growth_literacy", float(corr.loc["growth_pct", "literacy_pct"])),
         ("corr_growth_internet", float(corr.loc["growth_pct", "internet_users_pct"])),
         ("corr_literacy_internet", float(corr.loc["literacy_pct", "internet_users_pct"])),
-        ("corr_internet_income", float(corr.loc["internet_users_pct", "per_capita_income_inr"])),
-        ("corr_literacy_income", float(corr.loc["literacy_pct", "per_capita_income_inr"])),
+        ("corr_internet_income", float(corr.loc["internet_users_pct", "per_capita_income_INR"])),
+        ("corr_literacy_income", float(corr.loc["literacy_pct", "per_capita_income_INR"])),
         ("pairs_above_0_70", "; ".join(pairs) if pairs else "none"),
         ("pairs_above_0_70_count", int(len(pairs))),
     ]
