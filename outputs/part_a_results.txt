@@ -20,4 +20,4 @@ districts_Tier_3 = 115
 tier2_mean_growth_pct = 11.3003
 tier2_mean_literacy_pct = 75.5271
 tier2_mean_internet_pct = 27.3951
-tier2_mean_income_inr = 85338.1682
+tier2_mean_income_INR = 85338.1682
