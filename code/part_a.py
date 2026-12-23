@@ -84,7 +84,7 @@ def build_clean_data():
     stats["tier2_mean_growth_pct"] = float(tier2["growth_pct"].mean())
     stats["tier2_mean_literacy_pct"] = float(tier2["literacy_pct"].mean())
     stats["tier2_mean_internet_pct"] = float(tier2["internet_users_pct"].mean())
-    stats["tier2_mean_income_inr"] = float(tier2["per_capita_income_inr"].mean())
+    stats["tier2_mean_income_INR"] = float(tier2["per_capita_income_INR"].mean())
 
     return joined, tier2, stats
 
@@ -96,7 +96,7 @@ KEYS = [
     "mean_internet_observed", "mean_smartphone_observed", "economy_rows", "inner_merge_rows",
     "economy_only_rows", "rows_after_dropping_zero_population", "districts_Tier_1",
     "districts_Tier_2", "districts_Tier_3", "tier2_mean_growth_pct", "tier2_mean_literacy_pct",
-    "tier2_mean_internet_pct", "tier2_mean_income_inr",
+    "tier2_mean_internet_pct", "tier2_mean_income_INR",
 ]
 
 
@@ -108,7 +108,7 @@ if __name__ == "__main__":
         f"demographics_raw.csv rows = {len(d)}",
         f"digital_economy_raw.csv rows = {len(e)}",
         f"sum of population_2011 = {int(d['population_2011'].sum())}",
-        f"sum of per_capita_income_inr = {int(e['per_capita_income_inr'].sum())}",
+        f"sum of per_capita_income_INR = {int(e['per_capita_income_INR'].sum())}",
     ]
     with open("outputs/fingerprint.txt", "w") as f:
         f.write("\n".join(fingerprint) + "\n")
