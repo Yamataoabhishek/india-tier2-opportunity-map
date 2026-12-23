@@ -10,5 +10,5 @@ corr_growth_internet = -0.0237
 corr_literacy_internet = 0.4018
 corr_internet_income = 0.8077
 corr_literacy_income = 0.3111
-pairs_above_0_70 = internet_users_pct & per_capita_income_inr
+pairs_above_0_70 = internet_users_pct & per_capita_income_INR
 pairs_above_0_70_count = 1
